@@ -1,0 +1,101 @@
+# ==========================================
+# 1. Python Backend (Flask / PyTorch)
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv/
+
+# ==========================================
+# 2. React Frontend (Node.js)
+# ==========================================
+node_modules/
+frontend/node_modules/
+/frontend/build
+/frontend/dist
+.docusaurus
+.cache
+.npm
+
+# ==========================================
+# 3. Machine Learning & Data Files
+# ==========================================
+# Saved model weights (heavy files, dont push to git)
+*.pth
+*.pt
+*.h5
+*.pkl
+backend/static/models/*
+!backend/static/models/.gitkeep
+
+# ==========================================
+# 4. Database (SQLite)
+# ==========================================
+# Local database files (generate fresh on every machine)
+*.db
+*.sqlite
+*.sqlite3
+backend/database/landscape.db
+
+# ==========================================
+# 5. Environment Variables (API Keys)
+# ==========================================
+# NEVER PUSH YOUR GEMINI API KEY TO GITHUB!
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+frontend/.env
+backend/.env
+
+# ==========================================
+# 6. IDE & OS specific files
+# ==========================================
+# VS Code
+.vscode/
+!.vscode/extensions.json
+
+# PyCharm / IntelliJ
+.idea/
+
+# Mac OS
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# ==========================================
+# 7. Logs & Testing
+# ==========================================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pytest_cache/
+.coverage
+htmlcov/
